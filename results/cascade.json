@@ -1,0 +1,36 @@
+{
+ "tau1": 0.55,
+ "tau2": 0.7,
+ "small": "tiny_int8",
+ "big": "resnet18_int8",
+ "lat_small_ms": 0.142,
+ "lat_big_ms": 2.264,
+ "compute_saved_vs_big_pct": 71.5,
+ "small_only": {
+  "false_go": 0.5253164556962026,
+  "false_stop": 0.23923444976076555,
+  "acc": 0.6822916666666666,
+  "frac_escalated": 0.0,
+  "frac_safe_stop": 0.0,
+  "avg_latency_ms": 0.142,
+  "frac_flagged": 0.013194444444444444
+ },
+ "big_only": {
+  "false_go": 0.4012658227848101,
+  "false_stop": 0.20717703349282296,
+  "acc": 0.7395833333333334,
+  "frac_escalated": 0.0,
+  "frac_safe_stop": 0.0,
+  "avg_latency_ms": 2.264,
+  "frac_flagged": 0.013194444444444444
+ },
+ "cascade": {
+  "false_go": 0.41012658227848103,
+  "false_stop": 0.27799043062200957,
+  "acc": 0.6857638888888888,
+  "frac_escalated": 0.2222222222222222,
+  "frac_safe_stop": 0.13159722222222223,
+  "avg_latency_ms": 0.6451111111111111,
+  "frac_flagged": 0.013194444444444444
+ }
+}

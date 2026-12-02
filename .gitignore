@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Dataset files
+data/*.npz
+data/*.npy
+
+# Temporary experiment and backup files
+results_go_threshold_test/
+*.bak
+*.backup
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# Large source dataset
+data/*
+!data/.gitkeep
+
+# PyTorch checkpoints and training logs
+models/*.pt
+models/*trainlog.json
+models_baseline/
+
+# Cached arrays (datasets, logits, labels)
+*.npz
+*.npy
+
+# Experimental result folders
+results_baseline/
+results_improved/
+results_mobilenet_experiments/
+
+# Local backup files
+*.bak
+
+# Only keep the two ONNX models used by the final cascade
+models/onnx/*
+!models/onnx/tiny_int8.onnx
+!models/onnx/resnet18_int8.onnx

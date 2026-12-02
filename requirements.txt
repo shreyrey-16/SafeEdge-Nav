@@ -1,0 +1,10 @@
+numpy
+torch
+torchvision
+onnx
+onnxruntime
+opencv-python-headless
+matplotlib
+psutil
+h5py
+streamlit
